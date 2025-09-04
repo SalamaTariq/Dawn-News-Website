@@ -1,0 +1,148 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;;
+    }
+
+       /* Swap Images */
+
+.image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f8f8f8;
+      overflow-x: hidden;
+      height: 100vh; /* full screen height */
+    }
+
+    #befor {
+      width: 1000px;
+      height: auto;
+      transition: transform 0.3s ease, width 0.3s ease, height 0.3s ease;
+      cursor: pointer;
+    }
+
+    #befor:hover {
+      transform: scale(1.1); /* make image slightly bigger */
+    }
+
+    /* Ads image */
+
+#img {
+      position: fixed; 
+      top: 100px;
+      right: 0;
+      width: 20vw;        
+      height: auto;
+      z-index: 999;     
+      cursor: pointer;
+    }
+
+      .hidden{
+    display: none;
+}
+    /* ReadMore and readless Content */
+
+
+    .card {
+      margin: 15px;
+     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .main, .main2 {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+       background-color: #f8f8f8;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        width: 90% !important;
+      }
+      #img {
+      width: 95%;
+    }
+    }
+
+  /* Readmore hide css */
+
+#extraText{
+display: none;
+}
+#extraPara{
+display: none;
+}
+#extraLine{
+display: none;
+}
+#extraWord{
+display: none;
+}
+#extraWording{
+display: none;
+}
+#extraParagraph{
+display: none;
+}
+
+      /* Footer */
+
+
+.footer {
+background-color: #f8f8f8;
+  color: black;
+  padding: 40px 20px 20px;
+  font-size: 0.95rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+  margin: 10px;
+}
+
+.footer-section h5 {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: black;
+}
+
+.footer-section p {
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: black;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color:black;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color:black;
+}

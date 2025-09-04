@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+  
+    <title>Document</title>
+   
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+
+   
+  <!-- Nav-bar -->
+
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Dawm News</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Latest</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">World</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Prism</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Sports</a>
+        
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<!-- image Swap -->
+
+<div class="image-container">
+  <img src="./swap2.jpg" id="befor" onmouseover="swapPic()">
+  </div>
+    
+
+
+  <!-- Remove Image -->
+
+<img src="./ads.jpg" alt="ads" onclick="adds()" id="img"> 
+
+
+
+      <!-- ReadMore and Read Less -->
+
+  
+
+<div class="main ">
+<div class="card" style="width: 18rem;">
+  <img src="./sprt.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Cricketing Consequences and Fan Reactions</h5>
+    <p class="card-text">The latest development in the cricketing world has stirred strong reactions from players, analysts, and fans alike. <span id="extraText"> Whether it's a surprising match outcome, a controversial decision, or a standout performance, its impact is being felt across the sport. Teams are re-evaluating strategies, and selectors may reconsider squad dynamics moving forward. Social media is abuzz with discussions, showcasing how deeply cricket resonates with its global fanbase. As the tournament or series progresses, the ripple effects of this event could shape future games and team morale. Cricket lovers now eagerly await the next match, where momentum and form will be put to the test. </span></p>
+    <a href="#" class="btn btn-dark" id="redMore">Read More</a>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./bussnis.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Business Impact and Market Response</h5>
+    <p class="card-text">
+The latest developments have had a significant effect on the business landscape, influencing market trends and investor sentiment. <span id="extraPara"> Companies operating in the affected sectors are reassessing their strategies to adapt to the changing conditions. Experts suggest that the situation could lead to both short-term volatility and long-term opportunities, depending on how businesses respond. Consumer behavior may also shift, prompting brands to adjust their offerings. Meanwhile, financial analysts are closely monitoring stock movements, forecasting potential risks and gains. As the story continues to unfold, stakeholders across industries remain alert, preparing for a possible wave of economic transformation. </span></p>
+    <a href="#" class="btn btn-dark" id="readMore">Read More</a>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  
+  <img src="./sch.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Educational Implications and Future Outlook</h5>
+    <p class="card-text">
+The evolving socio-political and technological landscape has significant implications for education systems around the world. In Pakistan, current developments—ranging <span id="extraLine">from political transitions to digital advancements—are prompting educators, policymakers, and institutions to re-evaluate traditional models of learning. One of the most notable shifts is the increasing integration of digital technologies in classrooms. E-learning platforms, virtual classrooms, and AI-assisted learning tools are redefining how students interact with knowledge.Moreover, curriculum reforms are under discussion to better align academic content with real-world skills such as critical thinking, creativity, and digital literacy. With the job market evolving due to automation and artificial intelligence, educational institutions are under pressure to equip  .</span></p>
+  
+    <a href="#" class="btn btn-dark" id="readMor">Read More</a>
+  </div>
+</div>
+
+
+<div class="main2 ">
+<div class="card" style="width: 18rem;">
+  <img src="./hosp.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Hospital Response and Healthcare Implications</h5>
+    <p class="card-text">The recent incident has drawn attention to hospital operations and the broader healthcare system. Medical staff are working <span id="extraWord">tirelessly to manage increased patient needs while maintaining high standards of care. Administrators are reviewing protocols to ensure safety, efficiency, and readiness for future challenges. The event has also sparked public dialogue around healthcare infrastructure, staff support, and patient rights. As the situation evolves, hospitals across the region are taking proactive steps to strengthen their services. This moment serves as a reminder of the vital role healthcare institutions play, and the ongoing need for investment in medical resources and personnel. </span></p>
+    <a href="#" class="btn btn-dark" id="read">Read More</a>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./politic.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Political Shifts and Imran Khan’s Ongoing Influence</h5>
+    <p class="card-text">The latest developments surrounding Imran Khan continue to shape Pakistan’s political landscape. As the former Prime Minister <span id="extraWording">faces legal and political challenges, his influence remains significant among supporters and within opposition narratives. Khan’s stance on governance, accountability, and national sovereignty keeps him at the center of public debate. Political analysts note that his party's future moves could impact upcoming elections and policy direction. Meanwhile, public demonstrations and political discourse reflect deep divisions, underscoring the evolving nature of Pakistan’s democracy. As events unfold, all eyes remain on how Imran Khan and his allies navigate the turbulent political terrain ahead. </span></p>
+    <a href="#" class="btn btn-dark" id="reMo">Read More</a>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./phon.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Samsung Mobile Innovation and Market Response</h5>
+    <p class="card-text">Samsung continues to make headlines in the mobile industry with its latest release, showcasing advancements in design, performance, and user experience. <span id="extraParagraph">The new device reflects Samsung's commitment to innovation, featuring upgraded hardware, enhanced AI capabilities, and improved camera technology. Market analysts view this launch as a strategic move to maintain its competitive edge against rivals in both premium and mid-range segments. Consumer reactions have been largely positive, highlighting expectations for reliability and cutting-edge features. As the mobile market evolves, Samsung remains a key player shaping trends and setting new standards for smartphone technology across global markets. </span></p>
+    <a href="#" class="btn btn-dark" id="readM">Read More</a>
+  </div>
+</div>
+
+
+</div>
+
+
+
+<!-- Footer -->
+
+
+<footer class="footer mt-5">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h5>About Dawm News</h5>
+      <p>Dawm News is your trusted source for the latest headlines, in-depth reports, and breaking news from Pakistan and around the world.</p>
+    </div>
+
+    <div class="footer-section">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Latest</a></li>
+        <li><a href="#">World</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Tech</a></li>
+        <li><a href="#">Education</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h5>Follow Us</h5>
+      <ul class="social-links">
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Twitter (X)</a></li>
+        <li><a href="#">YouTube</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Dawm News. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
